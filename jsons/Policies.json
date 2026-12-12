@@ -1,0 +1,971 @@
+[
+  {
+    "name": "PHI_inquiry",
+    "era": "Ancient era",
+    "priorities": {
+      "Neutral": 5,
+      "Cultural": 6,
+      "Diplomatic": 4,
+      "Domination": 2,
+      "Scientific": 6
+    },
+    "uniques": [
+      "[+2 Culture] [in capital]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHI_desc_inquiry"
+      }
+    ],
+    "policies": [
+      {
+        "name": "PHI_natural_philosophy",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[+2 Science] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_natural_philosophy"
+          }
+        ]
+      },
+      {
+        "name": "PHI_argumentation",
+        "row": 1,
+        "column": 4,
+        "uniques": [
+          "[+2 Science, +2 Culture] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_argumentation"
+          }
+        ]
+      },
+      {
+        "name": "PHI_atomism",
+        "row": 2,
+        "column": 1,
+        "uniques": [
+          "[+4 Science] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_atomism"
+          }
+        ],
+        "requires": [
+          "PHI_natural_philosophy"
+        ]
+      },
+      {
+        "name": "PHI_skepticism",
+        "row": 2,
+        "column": 3,
+        "uniques": [
+          "[+2 Science, +2 Culture] [in capital]",
+          "Only available <after adopting [PHI_socratic_dialogue]>",
+          "Comment [PHIC_req_skepticism]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_skepticism"
+          }
+        ],
+        "requires": [
+          "PHI_argumentation"
+        ]
+      },
+      {
+        "name": "PHI_formal_logic",
+        "row": 2,
+        "column": 5,
+        "uniques": [
+          "[+2 Science, +2 Production] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_formal_logic"
+          }
+        ],
+        "requires": [
+          "PHI_argumentation"
+        ]
+      },
+      {
+        "name": "PHI_empiricism",
+        "row": 3,
+        "column": 1,
+        "uniques": [
+          "[+6]% [Science] [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_empiricism"
+          }
+        ],
+        "requires": [
+          "PHI_natural_philosophy",
+          "PHI_skepticism"
+        ]
+      },
+      {
+        "name": "PHI_rationalism",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "[+6]% [Science] [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_rationalism"
+          }
+        ],
+        "requires": [
+          "PHI_formal_logic",
+          "PHI_skepticism"
+        ]
+      },
+      {
+        "name": "PHI_symbolic_logic",
+        "row": 3,
+        "column": 5,
+        "uniques": [
+          "[+6]% [Science] [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_symbolic_logic"
+          }
+        ],
+        "requires": [
+          "PHI_formal_logic"
+        ]
+      },
+      {
+        "name": "PHI_scientific_method",
+        "row": 4,
+        "column": 2,
+        "uniques": [
+          "[+6]% [Science] [in all cities]",
+          "Free [PHIU_experimental_researcher] appears"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_scientific_method"
+          }
+        ],
+        "requires": [
+          "PHI_rationalism",
+          "PHI_empiricism"
+        ]
+      },
+      {
+        "name": "PHI_inquiry Complete",
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "name": "PHI_being_change",
+    "era": "Ancient era",
+    "priorities": {
+      "Neutral": 4,
+      "Cultural": 6,
+      "Diplomatic": 3,
+      "Domination": 2,
+      "Scientific": 5
+    },
+    "uniques": [
+      "[+2 Science] [in capital]",
+      "Only available <after adopting [PHI_natural_philosophy]>",
+      "Comment [PHIC_req_being_change]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHI_desc_being_change"
+      }
+    ],
+    "policies": [
+      {
+        "name": "PHI_forms",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+2 Science, +2 Culture] [in capital]",
+          "Only available <after adopting [PHI_socratic_dialogue]>",
+          "Comment [PHIC_req_forms]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_forms"
+          }
+        ]
+      },
+      {
+        "name": "PHI_hylomorphism",
+        "row": 1,
+        "column": 4,
+        "uniques": [
+          "[+2 Science, +2 Production] [in capital]",
+          "Only available <after adopting [PHI_socratic_dialogue]>",
+          "Comment [PHIC_req_hylomorphism]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_hylomorphism"
+          }
+        ]
+      },
+      {
+        "name": "PHI_neoplatonism",
+        "row": 2,
+        "column": 2,
+        "uniques": [
+          "[+4 Culture] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_neoplatonism"
+          }
+        ],
+        "requires": [
+          "PHI_forms"
+        ]
+      },
+      {
+        "name": "PHI_faith_reason",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "[+2 Culture] [in capital]",
+          "[+2 Happiness]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_faith_reason"
+          }
+        ],
+        "requires": [
+          "PHI_neoplatonism",
+          "PHI_hylomorphism"
+        ]
+      },
+      {
+        "name": "PHI_universal_realism",
+        "row": 4,
+        "column": 2,
+        "uniques": [
+          "[+2 Science, +2 Culture] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_universal_realism"
+          }
+        ],
+        "requires": [
+          "PHI_faith_reason"
+        ]
+      },
+      {
+        "name": "PHI_nominalism",
+        "row": 4,
+        "column": 4,
+        "uniques": [
+          "[+2 Science, +2 Gold] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_nominalism"
+          }
+        ],
+        "requires": [
+          "PHI_faith_reason"
+        ]
+      },
+      {
+        "name": "PHI_being_change Complete",
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "name": "PHI_human_community",
+    "era": "Ancient era",
+    "priorities": {
+      "Neutral": 5,
+      "Cultural": 6,
+      "Diplomatic": 5,
+      "Domination": 2,
+      "Scientific": 4
+    },
+    "uniques": [
+      "[+2 Culture] [in capital]",
+      "Only available <after adopting [PHI_inquiry]>",
+      "Comment [PHIC_req_human_community]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHI_desc_human_community"
+      }
+    ],
+    "policies": [
+      {
+        "name": "PHI_socratic_dialogue",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+2 Science, +2 Culture] [in capital]",
+          "Free [PHIU_dialectician] appears"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_socratic_dialogue"
+          }
+        ]
+      },
+      {
+        "name": "PHI_confucianism",
+        "row": 1,
+        "column": 5,
+        "uniques": [
+          "[+4 Culture] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_confucianism"
+          }
+        ]
+      },
+      {
+        "name": "PHI_daoism",
+        "row": 1,
+        "column": 7,
+        "uniques": [
+          "[+2 Food] [in capital]",
+          "[+2 Happiness]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_daoism"
+          }
+        ]
+      },
+      {
+        "name": "PHI_good_life",
+        "row": 2,
+        "column": 3,
+        "uniques": [
+          "[+2 Culture] [in capital]",
+          "[+2 Happiness]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_good_life"
+          }
+        ],
+        "requires": [
+          "PHI_socratic_dialogue"
+        ]
+      },
+      {
+        "name": "PHI_neo_confucianism",
+        "row": 2,
+        "column": 6,
+        "uniques": [
+          "[+4 Science, +4 Culture] [in capital]",
+          "Only available <after adopting [PHI_mahayana]>",
+          "Comment [PHIC_req_neo_confucianism]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_neo_confucianism"
+          }
+        ],
+        "requires": [
+          "PHI_confucianism"
+        ]
+      },
+      {
+        "name": "PHI_stoicism",
+        "row": 3,
+        "column": 1,
+        "uniques": [
+          "[+2 Culture] [in capital]",
+          "[+2 Happiness]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_stoicism"
+          }
+        ],
+        "requires": [
+          "PHI_good_life"
+        ]
+      },
+      {
+        "name": "PHI_epicureanism",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "[+2 Food] [in capital]",
+          "[+2 Happiness]",
+          "Only available <after adopting [PHI_atomism]>",
+          "Comment [PHIC_req_epicureanism]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_epicureanism"
+          }
+        ],
+        "requires": [
+          "PHI_good_life"
+        ]
+      },
+      {
+        "name": "PHI_utilitarianism",
+        "row": 3,
+        "column": 5,
+        "uniques": [
+          "[+6]% [Gold] [in all cities]",
+          "[+2 Happiness]",
+          "Only available <after adopting [PHI_empiricism]>",
+          "Comment [PHIC_req_utilitarianism]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_utilitarianism"
+          }
+        ],
+        "requires": [
+          "PHI_good_life"
+        ]
+      },
+      {
+        "name": "PHI_yangming",
+        "row": 3,
+        "column": 7,
+        "uniques": [
+          "[+2 Culture, +4 Production] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_yangming"
+          }
+        ],
+        "requires": [
+          "PHI_neo_confucianism"
+        ]
+      },
+      {
+        "name": "PHI_human_community Complete",
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "name": "PHI_suffering_liberation",
+    "era": "Ancient era",
+    "priorities": {
+      "Neutral": 4,
+      "Cultural": 6,
+      "Diplomatic": 5,
+      "Domination": 1,
+      "Scientific": 3
+    },
+    "uniques": [
+      "[+2 Culture] [in capital]",
+      "[+2 Happiness]",
+      "Only available <after adopting [PHI_inquiry]>",
+      "Comment [PHIC_req_suffering_liberation]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHI_desc_suffering_liberation"
+      }
+    ],
+    "policies": [
+      {
+        "name": "PHI_dependent_origination",
+        "row": 1,
+        "column": 3,
+        "uniques": [
+          "[+2 Science, +2 Culture] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_dependent_origination"
+          }
+        ]
+      },
+      {
+        "name": "PHI_mahayana",
+        "row": 2,
+        "column": 3,
+        "uniques": [
+          "[+2 Culture] [in capital]",
+          "[+2 Happiness]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_mahayana"
+          }
+        ],
+        "requires": [
+          "PHI_dependent_origination"
+        ]
+      },
+      {
+        "name": "PHI_suffering_liberation Complete",
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "name": "PHI_humanism",
+    "era": "Ancient era",
+    "priorities": {
+      "Neutral": 4,
+      "Cultural": 6,
+      "Diplomatic": 5,
+      "Domination": 2,
+      "Scientific": 4
+    },
+    "uniques": [
+      "[+4 Culture, +2 Gold] [in capital]",
+      "Free [PHIU_humanist] appears",
+      "Only available <after adopting [PHI_human_community]>",
+      "Comment [PHIC_req_humanism]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHI_desc_humanism"
+      }
+    ],
+    "policies": [
+      {
+        "name": "PHI_social_contract",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+2 Gold] [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_social_contract"
+          }
+        ]
+      },
+      {
+        "name": "PHI_structuralism",
+        "row": 1,
+        "column": 4,
+        "uniques": [
+          "[+4 Science, +4 Gold] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_structuralism"
+          }
+        ]
+      },
+      {
+        "name": "PHI_poststructuralism",
+        "row": 2,
+        "column": 4,
+        "uniques": [
+          "[+6]% [Culture] [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_poststructuralism"
+          }
+        ],
+        "requires": [
+          "PHI_structuralism"
+        ]
+      },
+      {
+        "name": "PHI_humanism Complete",
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "name": "PHI_critical_philosophy",
+    "era": "Ancient era",
+    "priorities": {
+      "Neutral": 5,
+      "Cultural": 6,
+      "Diplomatic": 4,
+      "Domination": 2,
+      "Scientific": 6
+    },
+    "uniques": [
+      "[+4 Science, +4 Culture] [in capital]",
+      "Free [PHIU_critical_philosopher] appears",
+      "Only available <after adopting [PHI_rationalism]> <after adopting [PHI_empiricism]>",
+      "Comment [PHIC_req_critical_philosophy]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHI_desc_critical_philosophy"
+      }
+    ],
+    "policies": [
+      {
+        "name": "PHI_modern_aesthetics",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[+6]% [Culture] [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_modern_aesthetics"
+          }
+        ]
+      },
+      {
+        "name": "PHI_phenomenology",
+        "row": 1,
+        "column": 3,
+        "uniques": [
+          "[+4 Science, +4 Culture] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_phenomenology"
+          }
+        ]
+      },
+      {
+        "name": "PHI_analytic_philosophy",
+        "row": 1,
+        "column": 5,
+        "uniques": [
+          "[+6]% [Science] [in all cities]",
+          "Only available <after adopting [PHI_symbolic_logic]>",
+          "Comment [PHIC_req_analytic_philosophy]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_analytic_philosophy"
+          }
+        ]
+      },
+      {
+        "name": "PHI_existential_question",
+        "row": 2,
+        "column": 1,
+        "uniques": [
+          "[+4 Culture] [in capital]",
+          "[+2 Happiness]",
+          "Only available <after adopting [PHI_humanism]>",
+          "Comment [PHIC_req_existential_question]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_existential_question"
+          }
+        ]
+      },
+      {
+        "name": "PHI_deontology",
+        "row": 2,
+        "column": 3,
+        "uniques": [
+          "[+2 Culture] [in capital]",
+          "[+2 Happiness]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_deontology"
+          }
+        ]
+      },
+      {
+        "name": "PHI_philosophy_science",
+        "row": 2,
+        "column": 5,
+        "uniques": [
+          "[+2 Science] [in all cities]",
+          "Only available <after adopting [PHI_scientific_method]>",
+          "Comment [PHIC_req_philosophy_science]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_philosophy_science"
+          }
+        ]
+      },
+      {
+        "name": "PHI_existentialism",
+        "row": 3,
+        "column": 1,
+        "uniques": [
+          "[+6]% [Culture] [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_existentialism"
+          }
+        ],
+        "requires": [
+          "PHI_existential_question",
+          "PHI_phenomenology"
+        ]
+      },
+      {
+        "name": "PHI_hermeneutics",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "[+6]% [Culture] [in all cities]",
+          "Only available <after adopting [PHI_humanism]>",
+          "Comment [PHIC_req_hermeneutics]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_hermeneutics"
+          }
+        ],
+        "requires": [
+          "PHI_phenomenology"
+        ]
+      },
+      {
+        "name": "PHI_philosophy_language",
+        "row": 3,
+        "column": 5,
+        "uniques": [
+          "[+2 Culture] [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_philosophy_language"
+          }
+        ],
+        "requires": [
+          "PHI_analytic_philosophy"
+        ]
+      },
+      {
+        "name": "PHI_bioethics",
+        "row": 4,
+        "column": 2,
+        "uniques": [
+          "[+10]% growth [in all cities]",
+          "[+2 Happiness]",
+          "Only available <after adopting [PHI_utilitarianism]>",
+          "Comment [PHIC_req_bioethics]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_bioethics"
+          }
+        ],
+        "requires": [
+          "PHI_deontology",
+          "PHI_philosophy_science"
+        ]
+      },
+      {
+        "name": "PHI_philosophy_mind",
+        "row": 4,
+        "column": 4,
+        "uniques": [
+          "[+6 Science] [in capital]",
+          "[+2 Happiness]",
+          "Only available <after adopting [PHI_empiricism]>",
+          "Comment [PHIC_req_philosophy_mind]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_philosophy_mind"
+          }
+        ],
+        "requires": [
+          "PHI_analytic_philosophy"
+        ]
+      },
+      {
+        "name": "PHI_critical_philosophy Complete",
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "name": "PHI_german_idealism",
+    "era": "Ancient era",
+    "priorities": {
+      "Neutral": 4,
+      "Cultural": 5,
+      "Diplomatic": 3,
+      "Domination": 3,
+      "Scientific": 4
+    },
+    "uniques": [
+      "[+6 Culture, +2 Science] [in capital]",
+      "Only available <after adopting [PHI_critical_philosophy]>",
+      "Comment [PHIC_req_german_idealism]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHI_desc_german_idealism"
+      }
+    ],
+    "policies": [
+      {
+        "name": "PHI_marxism",
+        "row": 1,
+        "column": 3,
+        "uniques": [
+          "[+2 Production] [in all cities]",
+          "Only available <after adopting [PHI_social_contract]>",
+          "Comment [PHIC_req_marxism]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_marxism"
+          }
+        ]
+      },
+      {
+        "name": "PHI_critical_theory",
+        "row": 2,
+        "column": 3,
+        "uniques": [
+          "[+4 Culture, +2 Science] [in capital]",
+          "[+2 Happiness]",
+          "Only available <after adopting [PHI_critical_philosophy]>",
+          "Comment [PHIC_req_critical_theory]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_critical_theory"
+          }
+        ],
+        "requires": [
+          "PHI_marxism"
+        ]
+      },
+      {
+        "name": "PHI_german_idealism Complete",
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "name": "PHI_modern_justice",
+    "era": "Ancient era",
+    "priorities": {
+      "Neutral": 5,
+      "Cultural": 6,
+      "Diplomatic": 6,
+      "Domination": 2,
+      "Scientific": 6
+    },
+    "uniques": [
+      "[+3 Happiness]",
+      "Free [PHIU_civic_educator] appears",
+      "Only available <after adopting [PHI_social_contract]> <after adopting [PHI_deontology]> <after adopting [PHI_utilitarianism]>",
+      "Comment [PHIC_req_modern_justice]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHI_desc_modern_justice"
+      }
+    ],
+    "policies": [
+      {
+        "name": "PHI_comparative_philosophy",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[+6]% [Culture] [in all cities]",
+          "Free [PHIU_comparative_philosopher] appears",
+          "Only available <after adopting [PHI_confucianism]> <after adopting [PHI_daoism]> <after adopting [PHI_mahayana]>",
+          "Comment [PHIC_req_comparative_philosophy]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_comparative_philosophy"
+          }
+        ]
+      },
+      {
+        "name": "PHI_environmental_philosophy",
+        "row": 1,
+        "column": 3,
+        "uniques": [
+          "[+2 Production] from [Forest] tiles [in all cities]",
+          "[+2 Happiness]",
+          "Only available <after adopting [PHI_philosophy_science]>",
+          "Comment [PHIC_req_environmental_philosophy]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_environmental_philosophy"
+          }
+        ]
+      },
+      {
+        "name": "PHI_public_deliberation",
+        "row": 1,
+        "column": 5,
+        "uniques": [
+          "[+2 Culture] [in all cities]",
+          "[+2 Happiness]",
+          "Only available <after adopting [PHI_critical_theory]> <after adopting [PHI_philosophy_language]>",
+          "Comment [PHIC_req_public_deliberation]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_public_deliberation"
+          }
+        ]
+      },
+      {
+        "name": "PHI_intercultural_philosophy",
+        "row": 2,
+        "column": 1,
+        "uniques": [
+          "[+6]% [Culture] [in all cities]",
+          "Gifts of Gold to City-States generate [+20]% more Influence",
+          "Only available <after adopting [PHI_hermeneutics]>",
+          "Comment [PHIC_req_intercultural_philosophy]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_intercultural_philosophy"
+          }
+        ],
+        "requires": [
+          "PHI_comparative_philosophy"
+        ]
+      },
+      {
+        "name": "PHI_ai_ethics",
+        "row": 2,
+        "column": 4,
+        "uniques": [
+          "[+2 Science, +2 Production] [in all cities]",
+          "Only available <after adopting [PHI_philosophy_mind]> <after adopting [PHI_philosophy_science]>",
+          "Comment [PHIC_req_ai_ethics]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "PHI_desc_ai_ethics"
+          }
+        ]
+      },
+      {
+        "name": "PHI_modern_justice Complete",
+        "uniques": []
+      }
+    ]
+  }
+]

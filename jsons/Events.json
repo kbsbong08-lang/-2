@@ -1,0 +1,28 @@
+[
+  {
+    "name": "PHIE_critical_treatise",
+    "presentation": "None",
+    "choices": [
+      {
+        "text": "PHIE_publish_critical_treatise",
+        "uniques": [
+          "Gain [400] [Culture] <(modified by game speed)>",
+          "Gain [200] [Science] <(modified by game speed)>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "PHIE_philosophical_exchange",
+    "presentation": "None",
+    "choices": [
+      {
+        "text": "PHIE_conduct_philosophical_exchange",
+        "uniques": [
+          "Gain [800] [Culture] <(modified by game speed)>",
+          "Gain [300] [Gold] <(modified by game speed)>"
+        ]
+      }
+    ]
+  }
+]

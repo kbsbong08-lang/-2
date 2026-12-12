@@ -1,0 +1,360 @@
+[
+  {
+    "name": "PHIB_observatory",
+    "cost": 100,
+    "maintenance": 1,
+    "science": 3,
+    "uniques": [
+      "Only available <after adopting [PHI_natural_philosophy]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_observatory"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_agora",
+    "cost": 100,
+    "maintenance": 1,
+    "science": 1,
+    "culture": 3,
+    "uniques": [
+      "Only available <after adopting [PHI_socratic_dialogue]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_agora"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_civic_school",
+    "cost": 120,
+    "maintenance": 1,
+    "culture": 3,
+    "happiness": 1,
+    "uniques": [
+      "Only available <after adopting [PHI_good_life]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_civic_school"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_logic_school",
+    "cost": 150,
+    "maintenance": 1,
+    "science": 3,
+    "production": 1,
+    "uniques": [
+      "Only available <after adopting [PHI_formal_logic]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_logic_school"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_academy",
+    "cost": 180,
+    "maintenance": 2,
+    "science": 3,
+    "culture": 3,
+    "uniques": [
+      "Only available <after adopting [PHI_forms]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_academy"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_lyceum",
+    "cost": 180,
+    "maintenance": 2,
+    "science": 3,
+    "production": 2,
+    "uniques": [
+      "Only available <after adopting [PHI_hylomorphism]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_lyceum"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_philosophy_garden",
+    "cost": 140,
+    "maintenance": 1,
+    "food": 2,
+    "happiness": 1,
+    "uniques": [
+      "Only available <after adopting [PHI_epicureanism]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_philosophy_garden"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_hyanggyo",
+    "cost": 140,
+    "maintenance": 1,
+    "culture": 3,
+    "gold": 1,
+    "uniques": [
+      "Only available <after adopting [PHI_confucianism]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_hyanggyo"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_buddhist_school",
+    "cost": 180,
+    "maintenance": 2,
+    "culture": 3,
+    "happiness": 1,
+    "uniques": [
+      "Only available <after adopting [PHI_mahayana]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_buddhist_school"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_seowon",
+    "cost": 260,
+    "maintenance": 2,
+    "science": 3,
+    "culture": 3,
+    "uniques": [
+      "Only available <after adopting [PHI_neo_confucianism]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_seowon"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_math_institute",
+    "cost": 300,
+    "maintenance": 3,
+    "science": 4,
+    "percentStatBonus": {
+      "science": 10
+    },
+    "uniques": [
+      "Only available <after adopting [PHI_rationalism]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_math_institute"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_observation_institute",
+    "cost": 300,
+    "maintenance": 3,
+    "science": 3,
+    "production": 2,
+    "percentStatBonus": {
+      "science": 5
+    },
+    "uniques": [
+      "Only available <after adopting [PHI_empiricism]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_observation_institute"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_laboratory",
+    "cost": 360,
+    "maintenance": 3,
+    "science": 5,
+    "production": 2,
+    "uniques": [
+      "Only available <after adopting [PHI_scientific_method]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_laboratory"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_civic_assembly",
+    "cost": 320,
+    "maintenance": 3,
+    "culture": 4,
+    "gold": 2,
+    "uniques": [
+      "Only available <after adopting [PHI_social_contract]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_civic_assembly"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_aesthetics_gallery",
+    "cost": 320,
+    "maintenance": 3,
+    "culture": 5,
+    "percentStatBonus": {
+      "culture": 10
+    },
+    "uniques": [
+      "Only available <after adopting [PHI_modern_aesthetics]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_aesthetics_gallery"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_workers_cooperative",
+    "cost": 380,
+    "maintenance": 3,
+    "gold": 2,
+    "production": 4,
+    "uniques": [
+      "Only available <after adopting [PHI_marxism]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_workers_cooperative"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_analytic_institute",
+    "cost": 420,
+    "maintenance": 3,
+    "science": 5,
+    "percentStatBonus": {
+      "science": 5
+    },
+    "uniques": [
+      "Only available <after adopting [PHI_analytic_philosophy]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_analytic_institute"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_civil_rights_center",
+    "cost": 450,
+    "maintenance": 4,
+    "culture": 4,
+    "happiness": 2,
+    "uniques": [
+      "Only available <after adopting [PHI_modern_justice]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_civil_rights_center"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_bioethics_institute",
+    "cost": 500,
+    "maintenance": 4,
+    "science": 3,
+    "food": 3,
+    "happiness": 1,
+    "uniques": [
+      "Only available <after adopting [PHI_bioethics]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_bioethics_institute"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_ecology_institute",
+    "cost": 500,
+    "maintenance": 4,
+    "science": 3,
+    "production": 3,
+    "happiness": 1,
+    "uniques": [
+      "Only available <after adopting [PHI_environmental_philosophy]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_ecology_institute"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_public_forum",
+    "cost": 500,
+    "maintenance": 4,
+    "culture": 6,
+    "happiness": 2,
+    "uniques": [
+      "Only available <after adopting [PHI_public_deliberation]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_public_forum"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_ai_ethics_institute",
+    "cost": 550,
+    "maintenance": 5,
+    "science": 6,
+    "production": 4,
+    "uniques": [
+      "Only available <after adopting [PHI_ai_ethics]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_ai_ethics_institute"
+      }
+    ]
+  },
+  {
+    "name": "PHIB_world_philosophy_forum",
+    "isNationalWonder": true,
+    "cost": 650,
+    "maintenance": 4,
+    "culture": 8,
+    "percentStatBonus": {
+      "culture": 15
+    },
+    "uniques": [
+      "Only available <after adopting [PHI_intercultural_philosophy]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIB_desc_world_philosophy_forum"
+      }
+    ]
+  }
+]

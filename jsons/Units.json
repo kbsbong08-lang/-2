@@ -1,0 +1,110 @@
+[
+  {
+    "name": "PHIU_dialectician",
+    "unitType": "Civilian",
+    "movement": 2,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Uncapturable",
+      "Never appears as a Barbarian unit",
+      "Gain [80] [Culture] <by consuming this unit> <(modified by game speed)>",
+      "Comment [PHIU_act_dialectician]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIU_desc_dialectician"
+      }
+    ]
+  },
+  {
+    "name": "PHIU_humanist",
+    "unitType": "Civilian",
+    "movement": 2,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Uncapturable",
+      "Never appears as a Barbarian unit",
+      "Gain [250] [Culture] <by consuming this unit> <(modified by game speed)>",
+      "Comment [PHIU_act_humanist]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIU_desc_humanist"
+      }
+    ]
+  },
+  {
+    "name": "PHIU_experimental_researcher",
+    "unitType": "Civilian",
+    "movement": 2,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Uncapturable",
+      "Never appears as a Barbarian unit",
+      "Gain [400] [Science] <by consuming this unit> <(modified by game speed)>",
+      "Comment [PHIU_act_experimental_researcher]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIU_desc_experimental_researcher"
+      }
+    ]
+  },
+  {
+    "name": "PHIU_critical_philosopher",
+    "unitType": "Civilian",
+    "movement": 2,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Uncapturable",
+      "Never appears as a Barbarian unit",
+      "Triggers a [PHIE_critical_treatise] event <by consuming this unit>",
+      "Comment [PHIU_act_critical_philosopher]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIU_desc_critical_philosopher"
+      }
+    ]
+  },
+  {
+    "name": "PHIU_civic_educator",
+    "unitType": "Civilian",
+    "movement": 2,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Uncapturable",
+      "Never appears as a Barbarian unit",
+      "Gain [600] [Culture] <by consuming this unit> <(modified by game speed)>",
+      "Comment [PHIU_act_civic_educator]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIU_desc_civic_educator"
+      }
+    ]
+  },
+  {
+    "name": "PHIU_comparative_philosopher",
+    "unitType": "Civilian",
+    "movement": 3,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Uncapturable",
+      "Never appears as a Barbarian unit",
+      "Triggers a [PHIE_philosophical_exchange] event <by consuming this unit>",
+      "Comment [PHIU_act_comparative_philosopher]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "PHIU_desc_comparative_philosopher"
+      }
+    ]
+  }
+]
